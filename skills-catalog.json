@@ -2347,8 +2347,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "1bb486909cc36ce608181c2af62c4716ba9cd7c7",
-      "hash": "sha256-AiGaMvFjgF95/FtOZPpPRyJtJrV3nZfKRg3wn9rmI3Q=",
+      "rev": "2815b93e2c54a87bd9b146df62704a0e84930929",
+      "hash": "sha256-brcTEdngomsCYzOWmh6kDSIeM32E61AwBGebnLzxfPs=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -3685,8 +3685,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "88310a1f9da899fc0581510f1cb9d5390c56c6be",
-      "hash": "sha256-QvVF1r46ekxf/bfa7UFLUaMMUb57ptFv29X8+AS1k9I=",
+      "rev": "0eae314cff5a3bf14c7693d88ccfe483dc39d54e",
+      "hash": "sha256-7CJSw4jBCP4xCpzf2/nff+8lI1e+wTNOhQrFz0mp5oI=",
       "skills": {
         "readme": {
           "name": "readme",
