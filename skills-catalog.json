@@ -585,8 +585,8 @@
     "addyosmani": {
       "owner": "addyosmani",
       "repo": "agent-skills",
-      "rev": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
-      "hash": "sha256-LqVRMZ5sSxXkCt5/PwYeJeiJxpQtAdUuQYIDrcQH1+A=",
+      "rev": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "hash": "sha256-ojE2FGwmmWn3Q3eJ3AdNBUpa7E/He3Chkp7EpbYAnYc=",
       "skills": {
         "accessibility-engineering": {
           "name": "accessibility-engineering",
@@ -2056,8 +2056,8 @@
     "hypergiant": {
       "owner": "gohypergiant",
       "repo": "agent-skills",
-      "rev": "666ea6599a607c09f041cdb9e3aa64232d0a5503",
-      "hash": "sha256-nVzlbiUInt9++g7jbOQJ8P0ThWthHbljcuvLAdn9wVE=",
+      "rev": "f276ab4543da47241ebd7107f828030972a55cc3",
+      "hash": "sha256-4Ks4GGgvN+6bB7lVu/YjTNndLZAO4KI8pqlKs8soGKM=",
       "skills": {
         "accelint-ac-to-playwright": {
           "name": "accelint-ac-to-playwright",
@@ -2229,8 +2229,8 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "5108325ecceabc899c761e07aa617b09c02445ee",
-      "hash": "sha256-A3tzJg4lXaQz4RN0d+N/nKwNm4DqUzG1S0w5l6FKWCg=",
+      "rev": "14472d57ac968d1a0322a568077277209b259183",
+      "hash": "sha256-tVDQdxlpXWN5iNNwGJPBSaRRfJPLL9VUe8RwaVkCNhE=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
@@ -2347,8 +2347,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "2815b93e2c54a87bd9b146df62704a0e84930929",
-      "hash": "sha256-brcTEdngomsCYzOWmh6kDSIeM32E61AwBGebnLzxfPs=",
+      "rev": "f10dc33c434e1daf5e001ec1c50594a6cde1bdbb",
+      "hash": "sha256-68KmolmKE9uRi6njihV8cGvMuJg3r5TCVLN70dnIRRU=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2613,8 +2613,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
-      "hash": "sha256-prQwn1as83NuoYIDee+ZJ2ETDVNoFbHNabSwzpy70mk=",
+      "rev": "005d8f6e8ec057b738adcd08a08b30db0478402d",
+      "hash": "sha256-FRYs+0KkT/Xt5nwWUFer3FOGetEZjUyjhe89JEEL5kk=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3271,6 +3271,11 @@
           "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
           "path": "pstack/skills/reflect"
         },
+        "pstack-reframe": {
+          "name": "pstack-reframe",
+          "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+          "path": "pstack/skills/reframe"
+        },
         "pstack-setup-pstack": {
           "name": "pstack-setup-pstack",
           "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices.",
@@ -3345,6 +3350,11 @@
           "name": "reflect",
           "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
           "path": "harness/pstack/claude-code/skills/reflect"
+        },
+        "reframe": {
+          "name": "reframe",
+          "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+          "path": "harness/pstack/claude-code/skills/reframe"
         },
         "reproduce-and-fix-issues": {
           "name": "reproduce-and-fix-issues",
@@ -3685,8 +3695,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "0eae314cff5a3bf14c7693d88ccfe483dc39d54e",
-      "hash": "sha256-7CJSw4jBCP4xCpzf2/nff+8lI1e+wTNOhQrFz0mp5oI=",
+      "rev": "8d2bb2b66fc32df442ba8bf919216a4743abf70d",
+      "hash": "sha256-jL/3U/KPkF7sNkJmgxEe70X3TsKkDktpS14PWevHj5Q=",
       "skills": {
         "readme": {
           "name": "readme",
