@@ -2229,13 +2229,18 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "14472d57ac968d1a0322a568077277209b259183",
-      "hash": "sha256-tVDQdxlpXWN5iNNwGJPBSaRRfJPLL9VUe8RwaVkCNhE=",
+      "rev": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+      "hash": "sha256-50afPPoq1/Xd+es0P6HOoL7U0b9oT9dxUpPgq4n3UUQ=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
           "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
           "path": "skills/agents-sdk"
+        },
+        "artifacts": {
+          "name": "artifacts",
+          "description": "Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. Use for the env.ARTIFACTS binding, creating, forking, or importing repositories, repo-scoped tokens, and pushing commits from a Worker.",
+          "path": "skills/artifacts"
         },
         "basin": {
           "name": "basin",
@@ -2276,6 +2281,11 @@
           "name": "durable-objects",
           "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
           "path": "skills/durable-objects"
+        },
+        "flagship": {
+          "name": "flagship",
+          "description": "Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. Use for the Flagship binding, targeting rules, percentage rollouts and A/B splits, kill switches, local flag stores, and flag-related API tokens.",
+          "path": "skills/flagship"
         },
         "frameworks-on-cloudflare": {
           "name": "frameworks-on-cloudflare",
@@ -2347,8 +2357,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "f10dc33c434e1daf5e001ec1c50594a6cde1bdbb",
-      "hash": "sha256-68KmolmKE9uRi6njihV8cGvMuJg3r5TCVLN70dnIRRU=",
+      "rev": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
+      "hash": "sha256-eKd2zFlyp5GBkRYTyYVQ+fEWjP8lBBjkeLKHbO51N4Y=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2410,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
-      "hash": "sha256-fc5+qmchp1IQ/rQP1olWKC1eC4VdYhaB7YYzC3+JBe0=",
+      "rev": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+      "hash": "sha256-kn99yoU6xzp3FydMJtiPdKz1uvUMkuIugr6xwJd1lwg=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2420,7 +2430,7 @@
         },
         "chief-of-staff": {
           "name": "chief-of-staff",
-          "description": "Pursue a long-running goal in a single session by co-ordinating subagents.",
+          "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
           "path": "skills/in-progress/chief-of-staff"
         },
         "claude-handoff": {
@@ -2613,8 +2623,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "005d8f6e8ec057b738adcd08a08b30db0478402d",
-      "hash": "sha256-FRYs+0KkT/Xt5nwWUFer3FOGetEZjUyjhe89JEEL5kk=",
+      "rev": "41e400932eca14f289e7db717a70455256b6d388",
+      "hash": "sha256-CRn8wNxmVQNq85FHrXBuKlrI+rs5W4p00awt7+XIy90=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3695,8 +3705,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "8d2bb2b66fc32df442ba8bf919216a4743abf70d",
-      "hash": "sha256-jL/3U/KPkF7sNkJmgxEe70X3TsKkDktpS14PWevHj5Q=",
+      "rev": "2c9e0fc021e086de2ba84b1bb5b2411efe36bd60",
+      "hash": "sha256-R45ZsPYr+XnzUZBZhmYGZn3DX4xwQXpmAuFcqLcP+wg=",
       "skills": {
         "readme": {
           "name": "readme",
@@ -3728,8 +3738,8 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "cd1011fcefe65a980b09a4810bf8506df436d572",
-      "hash": "sha256-Mm/ESQ/Y2hKlR+kisd5FRRe4LTBC1Q2NgQ9TRXYozbg=",
+      "rev": "60a692fb61cd61aeb39c3488de54f065eecea591",
+      "hash": "sha256-UgqI1uh/Pn1zDiycLM05mzUNrkyscj99OOK67P0oKFs=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
