@@ -2420,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
-      "hash": "sha256-kn99yoU6xzp3FydMJtiPdKz1uvUMkuIugr6xwJd1lwg=",
+      "rev": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "hash": "sha256-kM/OK6+kbTHzlN5d6wjL9hM80lolcSCoO8A1oRvEJEU=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2623,7 +2623,7 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "41e400932eca14f289e7db717a70455256b6d388",
+      "rev": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
       "hash": "sha256-CRn8wNxmVQNq85FHrXBuKlrI+rs5W4p00awt7+XIy90=",
       "skills": {
         "add-dictation": {
@@ -3705,8 +3705,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "2c9e0fc021e086de2ba84b1bb5b2411efe36bd60",
-      "hash": "sha256-R45ZsPYr+XnzUZBZhmYGZn3DX4xwQXpmAuFcqLcP+wg=",
+      "rev": "cc28486a716d01b06b50e1225b8cca6ef01112fb",
+      "hash": "sha256-a2dDLH8bMdLyUA+6x3zXUsS+EIHPB1MQQ7aaFpAhjvQ=",
       "skills": {
         "readme": {
           "name": "readme",
@@ -3720,7 +3720,7 @@
         },
         "stately": {
           "name": "stately",
-          "description": "Generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /stately, \"find all of the implicit state machines in my app\", \"make these flags explicit\", \"check my fix\", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.",
+          "description": "Generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /stately, /statechart (check a TLA+ spec and draw it as a statechart), \"find all of the implicit state machines in my app\", \"make these flags explicit\", \"check my fix\", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.",
           "path": "skills/stately"
         },
         "xstate-v5": {
