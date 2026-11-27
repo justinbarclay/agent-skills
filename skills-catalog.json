@@ -2623,8 +2623,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
-      "hash": "sha256-CRn8wNxmVQNq85FHrXBuKlrI+rs5W4p00awt7+XIy90=",
+      "rev": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+      "hash": "sha256-hWAEifOG9l+73lmokGB8ZPB45i9t7WR0jGMJSv6bkB4=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3705,8 +3705,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "cc28486a716d01b06b50e1225b8cca6ef01112fb",
-      "hash": "sha256-a2dDLH8bMdLyUA+6x3zXUsS+EIHPB1MQQ7aaFpAhjvQ=",
+      "rev": "316e35d3170f620116d936197ac1db34b50ebe4d",
+      "hash": "sha256-BS++SrnWlL7G6p4pQM1o7F/ABG9xC8eRd1GwYnv8zug=",
       "skills": {
         "readme": {
           "name": "readme",
