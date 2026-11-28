@@ -2420,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
-      "hash": "sha256-kM/OK6+kbTHzlN5d6wjL9hM80lolcSCoO8A1oRvEJEU=",
+      "rev": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "hash": "sha256-Y+tDX8bKHQ5hGp0R+DSmF2qs8r2tdBg/f4SA9kSeAm4=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -3705,8 +3705,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "316e35d3170f620116d936197ac1db34b50ebe4d",
-      "hash": "sha256-BS++SrnWlL7G6p4pQM1o7F/ABG9xC8eRd1GwYnv8zug=",
+      "rev": "9d92934408db139c915c820fd9932feeee93bc41",
+      "hash": "sha256-3Kek1/M++M+ABR/6/YYjRpV9ln1fU3BL9W/xKxriCSg=",
       "skills": {
         "readme": {
           "name": "readme",
