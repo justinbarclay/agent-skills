@@ -2623,8 +2623,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
-      "hash": "sha256-hWAEifOG9l+73lmokGB8ZPB45i9t7WR0jGMJSv6bkB4=",
+      "rev": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+      "hash": "sha256-03rGST7sqTAAvywOdz3iwKgiSgy740uvYJoHuJeWzak=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3303,7 +3303,7 @@
         },
         "pstack-statechart": {
           "name": "pstack-statechart",
-          "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+          "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
           "path": "pstack/skills/statechart"
         },
         "pstack-swarm": {
@@ -3413,7 +3413,7 @@
         },
         "statechart": {
           "name": "statechart",
-          "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+          "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
           "path": "harness/pstack/claude-code/skills/statechart"
         },
         "swarm": {
@@ -3705,8 +3705,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "9d92934408db139c915c820fd9932feeee93bc41",
-      "hash": "sha256-3Kek1/M++M+ABR/6/YYjRpV9ln1fU3BL9W/xKxriCSg=",
+      "rev": "c1e7c2bd23b675442a240af24b4a74d5ab6c23eb",
+      "hash": "sha256-2Ulc1DFgjVMf/25+iodBM6SGb+K6UQv5v4ic7XOaUEA=",
       "skills": {
         "readme": {
           "name": "readme",
