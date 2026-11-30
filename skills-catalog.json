@@ -2420,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-      "hash": "sha256-Y+tDX8bKHQ5hGp0R+DSmF2qs8r2tdBg/f4SA9kSeAm4=",
+      "rev": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+      "hash": "sha256-zSTPPKKHqIUP6wuTnUIVAudiBkyABNVHiwRk3flawY8=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -3705,9 +3705,14 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "c1e7c2bd23b675442a240af24b4a74d5ab6c23eb",
-      "hash": "sha256-2Ulc1DFgjVMf/25+iodBM6SGb+K6UQv5v4ic7XOaUEA=",
+      "rev": "b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45",
+      "hash": "sha256-nGtOuF8MaXS1dMh6+S8Iy4uSmRrhA4q9OR0q/YRciy0=",
       "skills": {
+        "model-based-testing": {
+          "name": "model-based-testing",
+          "description": "Write model-based tests with @xstate/test 2.0 beta, replace end-to-end tests with model-based tests without losing coverage, and visualize the model in Stately. Use for model-based testing, @xstate/test, generating tests from a state machine, testing every path, replacing Playwright, Cypress, Vitest, or Jest end-to-end tests with a model, coverage parity, or migrating from @xstate/test 0.x or 1.0 beta.",
+          "path": "skills/model-based-testing"
+        },
         "readme": {
           "name": "readme",
           "description": "Keep README files in sync with the repo using symbolic HTML comments. Use this skill whenever making a repo change that could affect documentation — code (exported APIs, configuration, examples, CLI commands, dependencies), repo structure (adding/removing/renaming files, directories, packages, or other sibling entries referenced by a listing comment), or metadata (package.json, manifests). Also use when authoring or editing README files to add or update symbolic comments. Trigger on any change — code or structural — that touches a construct referenced by an HTML comment in a markdown file.",
