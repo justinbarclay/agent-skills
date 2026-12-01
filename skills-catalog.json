@@ -2420,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
-      "hash": "sha256-zSTPPKKHqIUP6wuTnUIVAudiBkyABNVHiwRk3flawY8=",
+      "rev": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "hash": "sha256-iN7Ynrt9tr+unpt0f1/hgc09jt/Ob0TnVFA+NRUkIKY=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2507,6 +2507,11 @@
           "name": "migrate-to-shoehorn",
           "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
           "path": "skills/misc/migrate-to-shoehorn"
+        },
+        "perfect-docs": {
+          "name": "perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+          "path": "skills/in-progress/perfect-docs"
         },
         "pr": {
           "name": "pr",
@@ -2623,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-      "hash": "sha256-03rGST7sqTAAvywOdz3iwKgiSgy740uvYJoHuJeWzak=",
+      "rev": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
+      "hash": "sha256-tvGG9jNjX/6QvekLzqz9WyS/qcOyMZ7myW0YXnjJI4Y=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3303,7 +3308,7 @@
         },
         "pstack-statechart": {
           "name": "pstack-statechart",
-          "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
+          "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
           "path": "pstack/skills/statechart"
         },
         "pstack-swarm": {
@@ -3413,7 +3418,7 @@
         },
         "statechart": {
           "name": "statechart",
-          "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
+          "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
           "path": "harness/pstack/claude-code/skills/statechart"
         },
         "swarm": {
@@ -3705,8 +3710,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45",
-      "hash": "sha256-nGtOuF8MaXS1dMh6+S8Iy4uSmRrhA4q9OR0q/YRciy0=",
+      "rev": "9aa729a85e17ce27311eebe1c8f6d1dc39853f50",
+      "hash": "sha256-xe/BrxRzzOg3ENTDwROEvqkct75430VJN1AbfCoxQmc=",
       "skills": {
         "model-based-testing": {
           "name": "model-based-testing",
