@@ -3,8 +3,8 @@
     "anthropics": {
       "owner": "anthropics",
       "repo": "skills",
-      "rev": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "hash": "sha256-Gr9LatjawHHK9uKpoclWoiDHZ0NTpP3/4Pmeatl8p/Q=",
+      "rev": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "hash": "sha256-px3KMfWa5pJ5FhlQPANn7wN17Fk5kKzk/SjuBwoU7iU=",
       "skills": {
         "academy-guide": {
           "name": "academy-guide",
@@ -2357,8 +2357,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
-      "hash": "sha256-eKd2zFlyp5GBkRYTyYVQ+fEWjP8lBBjkeLKHbO51N4Y=",
+      "rev": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+      "hash": "sha256-0hT6KBaeJAH514HYSMHKDdrviOfxCaJS9KnyXZ4fe+s=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
-      "hash": "sha256-tvGG9jNjX/6QvekLzqz9WyS/qcOyMZ7myW0YXnjJI4Y=",
+      "rev": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "hash": "sha256-tJgX4Z8cInLlgGa9bqouFTi/Hj0LRMKHho81yjyV2HQ=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3748,8 +3748,8 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "60a692fb61cd61aeb39c3488de54f065eecea591",
-      "hash": "sha256-UgqI1uh/Pn1zDiycLM05mzUNrkyscj99OOK67P0oKFs=",
+      "rev": "8ad642eebafe248555a309b98be52d23f5de26ba",
+      "hash": "sha256-zh+gP6INL9BrIf8Gm8Py7iB4njxBgxr89/ClChxPZEo=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
@@ -3805,6 +3805,11 @@
           "name": "pulumi-debug-failed-operation",
           "description": "Debug a Pulumi update or preview that failed: read the failure Pulumi already\nrecorded, find what caused it, and fix it. Load this skill when the user asks\nto debug, diagnose, or fix a failed update or preview, or points at a failing\n`pulumi up` or `pulumi preview`. Don't load it for authoring new\ninfrastructure, migrations, or provider upgrades; those have their own skills.",
           "path": "pulumi/skills/pulumi-debug-failed-operation"
+        },
+        "pulumi-delivery": {
+          "name": "pulumi-delivery",
+          "description": "Author, register, run, operate, debug and migrate to Pulumi Delivery pipelines (delivery as code), which are Pulumi programs that use the `delivery` package to declare sources, stages, stacks, jobs and approval or manual gates. Use when the user asks to set up or change a delivery pipeline; promote releases between environments with Pulumi Delivery; register a pipeline with `pulumi delivery register`; dispatch a delivery run; continue or approve a gate; retry, cancel, roll back, redeploy, promote, pause or resume a stage; find why a delivery run or registration failed; or move GitHub Actions, other CI or Deployment settings to Pulumi Delivery. Do NOT use for a plain `pulumi up` of one stack or for Pulumi Deployments the user does not want to migrate.",
+          "path": "pulumi/skills/pulumi-delivery"
         },
         "pulumi-esc": {
           "name": "pulumi-esc",
