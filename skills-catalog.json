@@ -2420,8 +2420,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "4536c43243015826ff5a107fa6379f3f2419ae6c",
-      "hash": "sha256-bbxptsUSsWaB9nXeC9I7ugqth5rISvTen4kNzS6MCdo=",
+      "rev": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "hash": "sha256-daiUHObdufJkNMlB8NIAgWi2yRfehfxbUdFAYJo5Ivo=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "a19705b938adff9da71d626b13e8c7901370f8ef",
-      "hash": "sha256-vZ8sVGa+HczjaJXboAmR9tuO5XlJxCytwboMfFZUfug=",
+      "rev": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+      "hash": "sha256-7xj0XcdBJqpuAXL89SEw1MdFqr84YkHdbwSzRs4dDLg=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3760,8 +3760,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "9aa729a85e17ce27311eebe1c8f6d1dc39853f50",
-      "hash": "sha256-xe/BrxRzzOg3ENTDwROEvqkct75430VJN1AbfCoxQmc=",
+      "rev": "4868374a255ea22f1ce3b438f3e311db1c64e7fb",
+      "hash": "sha256-J5RYD00+rX1ei8F+R9yefr7l3bbnuPHVk+/0R+Nlo48=",
       "skills": {
         "model-based-testing": {
           "name": "model-based-testing",
@@ -3775,7 +3775,7 @@
         },
         "state-management": {
           "name": "state-management",
-          "description": "Model, review, and refactor application state so source state stays minimal, derived state is computed instead of synchronized, impossible states are not representable, and each piece of state lives in the right place. Use this whenever the user mentions state management, reducers, stores, Redux, Zustand, React state, Vue state, Pinia, selectors, derived state, duplicated state, boolean flags, invalid states, async status, useEffect soup, forms, wizards, filters, URL state, server state, or confusing UI logic, even if they do not explicitly ask for a \"state model.\"",
+          "description": "Model, review, and refactor application state. Use for duplicated or derived state, invalid combinations of boolean flags, reducers, selectors, async status, and ownership across component state, stores, URLs, and server caches. Covers React, Redux, Zustand, and Vue/Pinia. Use for forms, wizards, or filters when their state is hard to keep consistent.",
           "path": "skills/state-management"
         },
         "stately": {
