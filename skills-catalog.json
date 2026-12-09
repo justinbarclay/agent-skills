@@ -2229,8 +2229,8 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
-      "hash": "sha256-Ra59sHgdF0jZqfqTikWYHsaGqqMeBdJ0hy3Ms62cxAY=",
+      "rev": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "hash": "sha256-eHzeAVKHsY+uEMDvSS+pugvFkW72mo4IQRs3GyXzEh0=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
@@ -2307,6 +2307,11 @@
           "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.",
           "path": "skills/nextjs-on-cloudflare"
         },
+        "programmable-flow-protection": {
+          "name": "programmable-flow-protection",
+          "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.",
+          "path": "skills/programmable-flow-protection"
+        },
         "sandbox-migrate-to-next": {
           "name": "sandbox-migrate-to-next",
           "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.",
@@ -2357,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "2946882adfee307ac5f3ab9954595df375d630a7",
-      "hash": "sha256-JNblDw+NffQXWN5VZ1M40gw5p1ikMbL8rZa1yWGS1oc=",
+      "rev": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
+      "hash": "sha256-9beyzCMCzBHe4Ytr3BniJGTNf7yM3BFza7bziOSvoLs=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2420,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
-      "hash": "sha256-FU/CPeAqkPG/uxgr5whV8KHBMIDeGlNlvnt8bJm4dt4=",
+      "rev": "9169c92c5e536f285f006f878095963b4afc675e",
+      "hash": "sha256-s94/7q35fb6EYrElqOZpOhc2SgxzG1WYgCCIiya75yM=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "ecaecf2a4bcdf75d2e0ebfcd3a20dcdbcb2320a8",
-      "hash": "sha256-++V3ra4fkk8G9VwzqubRKvpZW/OGhr5mEDu4hLZ7ASc=",
+      "rev": "b5e70a6cd5086d029e369b7c46c1852b396912a5",
+      "hash": "sha256-bJu/76nbrfg19fKulvAh/0O+IY+SBDq1D/zV8S9v1OY=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -2905,6 +2910,11 @@
           "name": "origin-api",
           "description": "Routes questions about the Cursor Origin API to the right section of the Origin docs and names the few rules to check first. Use when a task mentions Origin, the Origin API, Origin Apps, or Origin webhooks, including creating an Origin App, authenticating as one, calling Origin endpoints, or handling Origin webhook deliveries.",
           "path": "origin-apps/skills/origin-api"
+        },
+        "personalize-with-prosocial": {
+          "name": "personalize-with-prosocial",
+          "description": "Use ProSocial when the user wants to take or continue their People Skills Index (PSI), check or rewrite a message for warmth and competence or in their own voice, audit a bio/profile/website first impression, prep to meet someone new, pull Science of People tactics or conversation starters, try or log a Behavioral Lab experiment, sync communication goals, or find voice roleplays, Charisma Dojos, or a Certified People Coach.",
+          "path": "third_party/prosocial/skills/personalize-with-prosocial"
         },
         "port-github-app-to-origin": {
           "name": "port-github-app-to-origin",
@@ -3760,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "4868374a255ea22f1ce3b438f3e311db1c64e7fb",
-      "hash": "sha256-J5RYD00+rX1ei8F+R9yefr7l3bbnuPHVk+/0R+Nlo48=",
+      "rev": "5e9241b568431926ce16d60d28bf27bb40711b95",
+      "hash": "sha256-yYGdBFjXxIrT+bKqiuuIKUT+QZIWly/x/1vXTxq1NAY=",
       "skills": {
         "model-based-testing": {
           "name": "model-based-testing",
@@ -3798,13 +3808,18 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "ed5c8c34dc0dc24dad2a82cb605641402f41b146",
-      "hash": "sha256-Lnd+C9iukfnsbzPXNoUkgiavf9swmRpXzgHIavGnlO8=",
+      "rev": "1555721e2e770947c59480b741d52ab4e1648b86",
+      "hash": "sha256-LtNO9iBzG5AVwN1Hc65NVTuGJpQPVsejliLjy4v1g8M=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
           "description": "Convert, migrate, or import AWS CloudFormation stacks or templates into Pulumi programs. Load this skill whenever a user wants to move from CloudFormation to Pulumi, convert a CFN template, import existing CloudFormation-managed resources into Pulumi, or asks about CloudFormation-to-Pulumi migration in any form. Also load when the user mentions cdk-importer in a migration context.",
           "path": "migration/skills/cloudformation-to-pulumi"
+        },
+        "overview-review": {
+          "name": "overview-review",
+          "description": "Review whether the pulumi-overview skill still tells the right Pulumi story after a change to another skill in this repository. Use when a pull request or branch in pulumi/agent-skills adds, updates, renames, or removes a skill other than pulumi-overview, before opening the PR or when asked to review it. Do not use for work outside the pulumi/agent-skills repository.",
+          "path": ".claude/skills/overview-review"
         },
         "package-usage": {
           "name": "package-usage",
@@ -3878,7 +3893,7 @@
         },
         "pulumi-overview": {
           "name": "pulumi-overview",
-          "description": "Use this skill for any task that creates, modifies, inspects, or destroys cloud infrastructure or SaaS configuration, from one-off CLI operations to full multi-resource projects, across providers in the Pulumi ecosystem. A typical project spans many providers (AWS or Azure or GCP, Kubernetes, Cloudflare, Auth0, Datadog, Vercel, and others), and Pulumi drives them through one CLI, one state model, and one credential layer. Trigger even when the user does not name Pulumi; phrasings like \"deploy this app,\" \"provision a database,\" \"stand up a VPC,\" \"configure Auth0,\" \"set up Datadog monitoring,\" or \"tear down staging\" qualify. Also trigger for tasks that migrate, port, or convert existing infrastructure code (Terraform, CloudFormation, CDK, Bicep, ARM) to Pulumi. Do not trigger for application runtime code that reads or writes data via cloud SDKs; that is application code, not infrastructure.",
+          "description": "Use this skill for any task that creates, modifies, inspects, or destroys cloud infrastructure or SaaS configuration, from a single resource to full multi-resource projects, across providers in the Pulumi ecosystem. A typical project spans many providers (AWS or Azure or GCP, Kubernetes, Cloudflare, Auth0, Datadog, Vercel, and others), and Pulumi drives them through one CLI, one state model, and one credential layer. Trigger even when the user does not name Pulumi; phrasings like \"deploy this app,\" \"provision a database,\" \"stand up a VPC,\" \"configure Auth0,\" \"set up Datadog monitoring,\" or \"tear down staging\" qualify. Also trigger for tasks that migrate, port, or convert existing infrastructure code (Terraform, CloudFormation, CDK, Bicep, ARM) to Pulumi. Do not trigger for application runtime code that reads or writes data via cloud SDKs; that is application code, not infrastructure.",
           "path": "pulumi/skills/pulumi-overview"
         },
         "pulumi-setup-agent-automation": {
