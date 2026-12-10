@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
-      "hash": "sha256-9beyzCMCzBHe4Ytr3BniJGTNf7yM3BFza7bziOSvoLs=",
+      "rev": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
+      "hash": "sha256-6aoR19Cpsx0d+y0D65ZwgJ5o51hEC9umjLcefxQCWKg=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "9169c92c5e536f285f006f878095963b4afc675e",
-      "hash": "sha256-s94/7q35fb6EYrElqOZpOhc2SgxzG1WYgCCIiya75yM=",
+      "rev": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "hash": "sha256-vgoOSkP9+dSqy/O9tmJw2JdtFRptEvM0/tXEK9A6J68=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2633,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "b5e70a6cd5086d029e369b7c46c1852b396912a5",
-      "hash": "sha256-bJu/76nbrfg19fKulvAh/0O+IY+SBDq1D/zV8S9v1OY=",
+      "rev": "86f7cdeff476dad1196e2edc7137488e68b97788",
+      "hash": "sha256-pXg63CcJSxDIGxb5Ajz8Gx2U4ifG9yjK+jQeL4vrdZY=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3770,9 +3770,14 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "5e9241b568431926ce16d60d28bf27bb40711b95",
-      "hash": "sha256-yYGdBFjXxIrT+bKqiuuIKUT+QZIWly/x/1vXTxq1NAY=",
+      "rev": "c66c28062b11553d41ac0bdafd56cf179cb69732",
+      "hash": "sha256-knYCU7rDeoYrm7C7GdJdiHu5GCh31NRB2IDwW5tpVKg=",
       "skills": {
+        "inspect-app": {
+          "name": "inspect-app",
+          "description": "Add Stately live inspection to an existing app that does not use XState, so the Stately inspector draws its actors, their states and the events between them as charts inferred from what really runs. Use for \"inspect my app in Stately\", \"show my app's state machines live\", \"instrument this repo for Stately\", \"watch how my server and browsers talk\", or seeing a running app's behavior without rewriting it. Not for apps that already run XState actors (pass `inspector.inspect` to `createActor` instead).",
+          "path": "skills/inspect-app"
+        },
         "model-based-testing": {
           "name": "model-based-testing",
           "description": "Write model-based tests with @xstate/test 2.0 beta, replace end-to-end tests with model-based tests without losing coverage, and visualize the model in Stately. Use for model-based testing, @xstate/test, generating tests from a state machine, testing every path, replacing Playwright, Cypress, Vitest, or Jest end-to-end tests with a model, coverage parity, or migrating from @xstate/test 0.x or 1.0 beta.",
@@ -4009,13 +4014,18 @@
     "cloudflare-security": {
       "owner": "cloudflare",
       "repo": "security-audit-skill",
-      "rev": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-      "hash": "sha256-oVVACjotkHvllQGxEP8yWaEt4c3GxT0d909TUM5P3NM=",
+      "rev": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "hash": "sha256-aruBfxcPaPqbQvc4b80a+5+ZWjoXQpQSZVLpSP8vQ3E=",
       "skills": {
         "cloudflare-security-security-audit": {
           "name": "cloudflare-security-security-audit",
-          "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+          "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
           "path": "skills/security-audit"
+        },
+        "lean": {
+          "name": "lean",
+          "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+          "path": "bench/audit-variants/lean"
         }
       }
     }
