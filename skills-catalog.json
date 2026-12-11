@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
-      "hash": "sha256-6aoR19Cpsx0d+y0D65ZwgJ5o51hEC9umjLcefxQCWKg=",
+      "rev": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
+      "hash": "sha256-7I/Nx5IIn0YSO8LVtVLck25LckeTKXd0/2lmsSZIgzA=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
-      "hash": "sha256-vgoOSkP9+dSqy/O9tmJw2JdtFRptEvM0/tXEK9A6J68=",
+      "rev": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "hash": "sha256-40bcWR+l4kz/PwksVFfNvsf/Il3ByhYYqUK0TOUtrAE=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2633,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "86f7cdeff476dad1196e2edc7137488e68b97788",
-      "hash": "sha256-pXg63CcJSxDIGxb5Ajz8Gx2U4ifG9yjK+jQeL4vrdZY=",
+      "rev": "8b41f6814e682e6c9614ab8537724a0dc72bdc3a",
+      "hash": "sha256-i+RqFE26wJrYx73BwbOXqvla3KoY7ILQx4bDSPJ5myo=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3770,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "c66c28062b11553d41ac0bdafd56cf179cb69732",
-      "hash": "sha256-knYCU7rDeoYrm7C7GdJdiHu5GCh31NRB2IDwW5tpVKg=",
+      "rev": "ee87a087f8395b06fa07bf72bc8e79104606a400",
+      "hash": "sha256-6mVQz76l1aUDpetwdEVJ36khPYtz9VPC+h9gJibX7qY=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
@@ -3795,7 +3795,7 @@
         },
         "stately": {
           "name": "stately",
-          "description": "Generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /stately, /statechart (check a TLA+ spec and draw it as a statechart), \"find all of the implicit state machines in my app\", \"make these flags explicit\", \"check my fix\", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.",
+          "description": "Write and edit XState machines (XState v6 by default) and check each one after every edit, generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /stately, /statechart (check a TLA+ spec and draw it as a statechart), \"find all of the implicit state machines in my app\", \"make these flags explicit\", \"check my fix\", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.",
           "path": "skills/stately"
         },
         "xstate-v5": {
@@ -3813,8 +3813,8 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "1555721e2e770947c59480b741d52ab4e1648b86",
-      "hash": "sha256-LtNO9iBzG5AVwN1Hc65NVTuGJpQPVsejliLjy4v1g8M=",
+      "rev": "973a156dcf5b67e4647ddbeeb52656ab6ab73652",
+      "hash": "sha256-OQPOZDUVW8pSWV7fddYYiC1HqdIafbPc4yEZE6Lxgr8=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
@@ -3913,7 +3913,7 @@
         },
         "pulumi-upgrade-provider": {
           "name": "pulumi-upgrade-provider",
-          "description": "Automate Pulumi provider repo upgrades with the `upgrade-provider` tool. Use when upgrading a pulumi provider repository to a new upstream version, running `upgrade-provider`, and addressing its common failure modes like patch conflicts or missing module mappings.",
+          "description": "Automate Pulumi bridged provider repository upgrades with `upgrade-provider`, review the local result, and submit the upgrade PR. Use when bumping a Pulumi provider repo to a new upstream Terraform provider release or Terraform bridge version, running or retrying `upgrade-provider`, or fixing upgrade blockers such as upstream patch conflicts, interrupted `pulumi/patch-checkout` state, SDKv2-to-Plugin-Framework migrations, missing resource/module mappings in `tfgen`, `go get` / ignored `replace` directive errors (`unknown revision v0.0.0`), duplicate `.NET` SDK files, or `TODO` placeholders in `provider/replacements.json`. Do NOT use for upgrading a provider SDK dependency inside a user's Pulumi IaC program (use skill `provider-upgrade`), or for general Go dependency updates, SDK-only changes, or provider bug fixes unrelated to an upstream or bridge upgrade.",
           "path": "package-maintenance/skills/pulumi-upgrade-provider"
         },
         "upstream-patches": {
