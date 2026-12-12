@@ -304,8 +304,8 @@
     "vercel": {
       "owner": "vercel-labs",
       "repo": "agent-skills",
-      "rev": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "hash": "sha256-gGacyJJnu1wf2y1CKGVjIyVbTOBnkly2ouYQSbgPb0E=",
+      "rev": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "hash": "sha256-Rb5i3wzD1HGmRdugEaF2CumdKrvGhL836EwHmWmFawQ=",
       "skills": {
         "composition-patterns": {
           "name": "composition-patterns",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
-      "hash": "sha256-40bcWR+l4kz/PwksVFfNvsf/Il3ByhYYqUK0TOUtrAE=",
+      "rev": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "hash": "sha256-RPcdUwGU7SzAYaHYAIeFCTlageKF7TOx17rVgL659bE=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2633,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "8b41f6814e682e6c9614ab8537724a0dc72bdc3a",
-      "hash": "sha256-i+RqFE26wJrYx73BwbOXqvla3KoY7ILQx4bDSPJ5myo=",
+      "rev": "c6a1d764ee9eb0308ee099e17c04e566c76128b9",
+      "hash": "sha256-GYpB4VIvlLBgraPXv//YxSOSmmRtJVd455ljusRxxyw=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3566,8 +3566,8 @@
     "superpowers": {
       "owner": "obra",
       "repo": "superpowers",
-      "rev": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "sha256-rP5YsyGuPd9YSW/Fj3aukrq1bLuV+nwwQMK4JaZQgkI=",
+      "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
       "skills": {
         "brainstorming": {
           "name": "brainstorming",
@@ -3770,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "ee87a087f8395b06fa07bf72bc8e79104606a400",
-      "hash": "sha256-6mVQz76l1aUDpetwdEVJ36khPYtz9VPC+h9gJibX7qY=",
+      "rev": "a5b79e2474641088514f41110eeb156bb3fe5bfb",
+      "hash": "sha256-ElUoIVM+5Xx0a44UM90vB0DGSQnBI5rAgQbAp3dUC1U=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
