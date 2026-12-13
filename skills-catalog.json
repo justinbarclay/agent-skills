@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
-      "hash": "sha256-RPcdUwGU7SzAYaHYAIeFCTlageKF7TOx17rVgL659bE=",
+      "rev": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "hash": "sha256-bP71OFKDmF7CRKS2glHeLjGwFMB/+DvgpOgayekyYTA=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2633,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "c6a1d764ee9eb0308ee099e17c04e566c76128b9",
-      "hash": "sha256-GYpB4VIvlLBgraPXv//YxSOSmmRtJVd455ljusRxxyw=",
+      "rev": "67f6abcbeaa4b549c30f7fd7074424b3f747dcab",
+      "hash": "sha256-7+S53vF3649H9FxXzILKa/FCwLR563BkBw2RPHCKCLc=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3770,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "a5b79e2474641088514f41110eeb156bb3fe5bfb",
-      "hash": "sha256-ElUoIVM+5Xx0a44UM90vB0DGSQnBI5rAgQbAp3dUC1U=",
+      "rev": "c0c1e7196e128acf29249c52a8f848f20264bd9f",
+      "hash": "sha256-1qga2Hp86fKMlk56Xtor4rO/AyG6IaxzC3HFDaisvYA=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
