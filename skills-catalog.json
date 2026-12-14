@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
-      "hash": "sha256-bP71OFKDmF7CRKS2glHeLjGwFMB/+DvgpOgayekyYTA=",
+      "rev": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+      "hash": "sha256-TQ9u761p/w+030/ALl6zd4IPZ/LRiMHJ8NQYOMSLBE0=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2633,8 +2633,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "67f6abcbeaa4b549c30f7fd7074424b3f747dcab",
-      "hash": "sha256-7+S53vF3649H9FxXzILKa/FCwLR563BkBw2RPHCKCLc=",
+      "rev": "0a7e681e52d45436846fd182ca728e7d5b5f7435",
+      "hash": "sha256-Ps70p24xoZL2yGaPFKQQL/TSCu5aeCNscNrhvucwixw=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
