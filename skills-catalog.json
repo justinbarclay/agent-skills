@@ -2229,8 +2229,8 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "a1a43d22585ad23bc4e51dc45dd70be030315939",
-      "hash": "sha256-eHzeAVKHsY+uEMDvSS+pugvFkW72mo4IQRs3GyXzEh0=",
+      "rev": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "hash": "sha256-7hOxfUlp2uf3xeo0JUlyCYYxGLoI835DjmOKVaHPQAM=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
@@ -2249,7 +2249,7 @@
         },
         "cf-cli": {
           "name": "cf-cli",
-          "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
+          "description": "Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflare projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf docs search, cf init/dev/build/deploy, migrating Wrangler projects with cf migrate, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
           "path": "skills/cf-cli"
         },
         "cloudflare": {
@@ -2354,7 +2354,7 @@
         },
         "wrangler": {
           "name": "wrangler",
-          "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead.",
+          "description": "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. Cloudflare CLI (cf) 1.0 is the recommended default for all new applications, and existing Wrangler projects are advised to attempt migrating to cf with cf migrate.",
           "path": "skills/wrangler"
         }
       }
@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
-      "hash": "sha256-7I/Nx5IIn0YSO8LVtVLck25LckeTKXd0/2lmsSZIgzA=",
+      "rev": "2c5e8d1399858616374230fc16ab912d628af6ca",
+      "hash": "sha256-aIIh3aNr6ym4w+KmcOy6w0PaW8NjcO8KRfQTJ9wr/jI=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-      "hash": "sha256-TQ9u761p/w+030/ALl6zd4IPZ/LRiMHJ8NQYOMSLBE0=",
+      "rev": "665a2d04a818b88e57e5f535f958794134857c25",
+      "hash": "sha256-XxZJxw/ZTwsyE2tGZcrIAKC0RB3VWcmFxRe2nCW5Bro=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2548,11 +2548,6 @@
           "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
           "path": "skills/engineering/setup-matt-pocock-skills"
         },
-        "setup-pre-commit": {
-          "name": "setup-pre-commit",
-          "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
-          "path": "skills/misc/setup-pre-commit"
-        },
         "setup-ts-deep-modules": {
           "name": "setup-ts-deep-modules",
           "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
@@ -2633,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "0a7e681e52d45436846fd182ca728e7d5b5f7435",
-      "hash": "sha256-Ps70p24xoZL2yGaPFKQQL/TSCu5aeCNscNrhvucwixw=",
+      "rev": "f99500fad55ea7f3fd1e54fc392364c0762321bc",
+      "hash": "sha256-jQM4IWAY2bRFr++khrm7sbDkc+ollX8Dgdmh9zp1gVQ=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3770,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "c0c1e7196e128acf29249c52a8f848f20264bd9f",
-      "hash": "sha256-1qga2Hp86fKMlk56Xtor4rO/AyG6IaxzC3HFDaisvYA=",
+      "rev": "044862ca2eeff2546823d58ce43f4db0e8c7870a",
+      "hash": "sha256-SI2/GB8sKoYi+yJ8WMJNrXd2jXLOsNjYHJ5g+yqU4W8=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
@@ -4014,8 +4009,8 @@
     "cloudflare-security": {
       "owner": "cloudflare",
       "repo": "security-audit-skill",
-      "rev": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
-      "hash": "sha256-aruBfxcPaPqbQvc4b80a+5+ZWjoXQpQSZVLpSP8vQ3E=",
+      "rev": "15939b9ecd55c2dcf402c1fb053d370ac94da467",
+      "hash": "sha256-R1C3mlneyf5okw09OWa1aqmdVWhuSxzMrVnyJvMvmT0=",
       "skills": {
         "cloudflare-security-security-audit": {
           "name": "cloudflare-security-security-audit",
