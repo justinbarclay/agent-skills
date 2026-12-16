@@ -2229,8 +2229,8 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "26a7b484ceb2a820a38febe110d190e8cefc7913",
-      "hash": "sha256-7hOxfUlp2uf3xeo0JUlyCYYxGLoI835DjmOKVaHPQAM=",
+      "rev": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+      "hash": "sha256-rJPdqH6IVHdbtIkdFWqE1KYAPibwZs7HnE73rDSdcGs=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "2c5e8d1399858616374230fc16ab912d628af6ca",
-      "hash": "sha256-aIIh3aNr6ym4w+KmcOy6w0PaW8NjcO8KRfQTJ9wr/jI=",
+      "rev": "43ac9d1a33de484379ccd7fd9700fc38060667b4",
+      "hash": "sha256-zJROoenuHROGkMnhlekjKl8eH3ZLZyjP5EMcGp/craY=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,18 +2425,13 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "665a2d04a818b88e57e5f535f958794134857c25",
-      "hash": "sha256-XxZJxw/ZTwsyE2tGZcrIAKC0RB3VWcmFxRe2nCW5Bro=",
+      "rev": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "hash": "sha256-V1gRjNynwS7h9vvNZFKvV4q9OqxQ4WM87QyYiLeGOP8=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
           "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
           "path": "skills/engineering/ask-matt"
-        },
-        "chief-of-staff": {
-          "name": "chief-of-staff",
-          "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
-          "path": "skills/in-progress/chief-of-staff"
         },
         "claude-handoff": {
           "name": "claude-handoff",
@@ -2462,6 +2457,11 @@
           "name": "domain-modeling",
           "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
           "path": "skills/engineering/domain-modeling"
+        },
+        "ea": {
+          "name": "ea",
+          "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+          "path": "skills/in-progress/ea"
         },
         "git-guardrails-claude-code": {
           "name": "git-guardrails-claude-code",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "f99500fad55ea7f3fd1e54fc392364c0762321bc",
-      "hash": "sha256-jQM4IWAY2bRFr++khrm7sbDkc+ollX8Dgdmh9zp1gVQ=",
+      "rev": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "hash": "sha256-XQUH3/ZX6ZBbgRhx6F/h7C547eqPr30eeje4vzFHINA=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "044862ca2eeff2546823d58ce43f4db0e8c7870a",
-      "hash": "sha256-SI2/GB8sKoYi+yJ8WMJNrXd2jXLOsNjYHJ5g+yqU4W8=",
+      "rev": "091146973cde93da05b631a1ffdd091156947d88",
+      "hash": "sha256-7lvxz8Nra/Eo8vRSejYdpfRk//dBLCt9xZ6YvdcuF9Y=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
@@ -4009,8 +4009,8 @@
     "cloudflare-security": {
       "owner": "cloudflare",
       "repo": "security-audit-skill",
-      "rev": "15939b9ecd55c2dcf402c1fb053d370ac94da467",
-      "hash": "sha256-R1C3mlneyf5okw09OWa1aqmdVWhuSxzMrVnyJvMvmT0=",
+      "rev": "8304034de403082b389a20eeef0e19ad4bc2078c",
+      "hash": "sha256-8Pugij367uxC27D2YjMhm01dzShD7MztH8roxtq3LRc=",
       "skills": {
         "cloudflare-security-security-audit": {
           "name": "cloudflare-security-security-audit",
