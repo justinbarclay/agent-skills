@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "43ac9d1a33de484379ccd7fd9700fc38060667b4",
-      "hash": "sha256-zJROoenuHROGkMnhlekjKl8eH3ZLZyjP5EMcGp/craY=",
+      "rev": "3154ef8f493aabeb51b0a056ae5b4e27fa119eff",
+      "hash": "sha256-vE875IQ6Tmu1NDR/EX230QZnw7mPE8TFqWbfrxPBOlY=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2387,7 +2387,7 @@
         },
         "stripe-best-practices": {
           "name": "stripe-best-practices",
-          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, incorporating a C-Corp or LLC company in Delaware, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
           "path": "skills/stripe-best-practices"
         },
         "stripe-bfcm-dashboard": {
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
-      "hash": "sha256-XQUH3/ZX6ZBbgRhx6F/h7C547eqPr30eeje4vzFHINA=",
+      "rev": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
+      "hash": "sha256-l+9Ry36iEKFUydYfnSyCBfmAtDnfS8GSLvw8qjOaNY8=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3808,8 +3808,8 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "973a156dcf5b67e4647ddbeeb52656ab6ab73652",
-      "hash": "sha256-OQPOZDUVW8pSWV7fddYYiC1HqdIafbPc4yEZE6Lxgr8=",
+      "rev": "3c3d3849af124b333472e6f0f51632a376f4cb06",
+      "hash": "sha256-6Mh5vjbO1Ig5804lmDRx9Wb/8vYLxy5Vem/qJ1XN6Jo=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
@@ -4009,8 +4009,8 @@
     "cloudflare-security": {
       "owner": "cloudflare",
       "repo": "security-audit-skill",
-      "rev": "8304034de403082b389a20eeef0e19ad4bc2078c",
-      "hash": "sha256-8Pugij367uxC27D2YjMhm01dzShD7MztH8roxtq3LRc=",
+      "rev": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
+      "hash": "sha256-8Yb/+bbFfbwg5OQdQAMkIwhsqme8i1/58flnPYahq/s=",
       "skills": {
         "cloudflare-security-security-audit": {
           "name": "cloudflare-security-security-audit",
