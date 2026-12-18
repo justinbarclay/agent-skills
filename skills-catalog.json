@@ -2229,8 +2229,8 @@
     "cloudflare": {
       "owner": "cloudflare",
       "repo": "skills",
-      "rev": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
-      "hash": "sha256-rJPdqH6IVHdbtIkdFWqE1KYAPibwZs7HnE73rDSdcGs=",
+      "rev": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "hash": "sha256-++FkCxzb9u3upAcR3PGt2Ial12xvjAn5JQ7yDwUA7ho=",
       "skills": {
         "agents-sdk": {
           "name": "agents-sdk",
@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "3154ef8f493aabeb51b0a056ae5b4e27fa119eff",
-      "hash": "sha256-vE875IQ6Tmu1NDR/EX230QZnw7mPE8TFqWbfrxPBOlY=",
+      "rev": "c7a0580169add3913fded64b9aeb6c43e87ca794",
+      "hash": "sha256-mXflsNCJ7ARHiliklmDhmzwqco/GxCts/H3QDPvsWUw=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
-      "hash": "sha256-V1gRjNynwS7h9vvNZFKvV4q9OqxQ4WM87QyYiLeGOP8=",
+      "rev": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "hash": "sha256-DyMKTrOgl2y2Zzw8jMeSJmXpaeDROrUUjrPlN+H3fsM=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
-      "hash": "sha256-l+9Ry36iEKFUydYfnSyCBfmAtDnfS8GSLvw8qjOaNY8=",
+      "rev": "6ddd43568b1b1629fa4a51a7e834324e8fae88eb",
+      "hash": "sha256-8AVr0ZDoXTqlDlF6L3sZq2XqU4Z7tNCksKqmeBhYA0Q=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,12 +3765,12 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "091146973cde93da05b631a1ffdd091156947d88",
-      "hash": "sha256-7lvxz8Nra/Eo8vRSejYdpfRk//dBLCt9xZ6YvdcuF9Y=",
+      "rev": "706c0fea3d676a5d2c51b12f5b4585e91c10c59d",
+      "hash": "sha256-xyyAvElxZ/SKa+KztSUX9PtOo0TiUvCxF3rLKIwWo1c=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
-          "description": "Add Stately live inspection to an existing app that does not use XState, so the Stately inspector draws its actors, their states and the events between them as charts inferred from what really runs. Use for \"inspect my app in Stately\", \"show my app's state machines live\", \"instrument this repo for Stately\", \"watch how my server and browsers talk\", or seeing a running app's behavior without rewriting it. Not for apps that already run XState actors (pass `inspector.inspect` to `createActor` instead).",
+          "description": "Connect any running app to Stately live inspection, so the inspector draws its actors, their states and the events between them while it runs. Covers XState apps (two lines), apps that already export OpenTelemetry traces (no code), and apps with no state machines at all (charts inferred from small hooks). Use for \"connect my app to Stately\", \"inspect my app in Stately\", \"show my app's state machines live\", \"instrument this repo for Stately\", \"watch how my server and browsers talk\", or seeing a running app's behavior without rewriting it.",
           "path": "skills/inspect-app"
         },
         "model-based-testing": {
@@ -3808,8 +3808,8 @@
     "pulumi": {
       "owner": "pulumi",
       "repo": "agent-skills",
-      "rev": "3c3d3849af124b333472e6f0f51632a376f4cb06",
-      "hash": "sha256-6Mh5vjbO1Ig5804lmDRx9Wb/8vYLxy5Vem/qJ1XN6Jo=",
+      "rev": "fe195529bcd970fcb0da6c8714baa50f6761dda1",
+      "hash": "sha256-DzmR2oGPAhyGc+uTPIV77g2bPJhefXri9OzHByPR934=",
       "skills": {
         "cloudformation-to-pulumi": {
           "name": "cloudformation-to-pulumi",
@@ -4009,8 +4009,8 @@
     "cloudflare-security": {
       "owner": "cloudflare",
       "repo": "security-audit-skill",
-      "rev": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
-      "hash": "sha256-8Yb/+bbFfbwg5OQdQAMkIwhsqme8i1/58flnPYahq/s=",
+      "rev": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "hash": "sha256-Q1M/AmIcco/0g8SUjOsh2ySOx/I0bWPSLvU85pMOVTY=",
       "skills": {
         "cloudflare-security-security-audit": {
           "name": "cloudflare-security-security-audit",
