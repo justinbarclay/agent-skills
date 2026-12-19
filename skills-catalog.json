@@ -2056,8 +2056,8 @@
     "hypergiant": {
       "owner": "gohypergiant",
       "repo": "agent-skills",
-      "rev": "032bbbeadd2f5a42680f08a4d08271cbe7ef40a8",
-      "hash": "sha256-12oHbXTckx5KbEt7pvEt2y086VOOqBWFAUiE+LdFYn0=",
+      "rev": "b1ba4e6df2e32d486c7804709b1970dd7d40cb86",
+      "hash": "sha256-ya7YqseICuI/1HlXmhc/6uYIOyeAEAbR7bovfA+oRVQ=",
       "skills": {
         "accelint-ac-to-playwright": {
           "name": "accelint-ac-to-playwright",
@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "c7a0580169add3913fded64b9aeb6c43e87ca794",
-      "hash": "sha256-mXflsNCJ7ARHiliklmDhmzwqco/GxCts/H3QDPvsWUw=",
+      "rev": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "hash": "sha256-QgP/FTYgUZFbNxW3BJUBS0S/n36o+vi6hOreeL0ZZG0=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "61703f8f71d668e40369940cc95e0d758d02e67b",
-      "hash": "sha256-DyMKTrOgl2y2Zzw8jMeSJmXpaeDROrUUjrPlN+H3fsM=",
+      "rev": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "hash": "sha256-AdSZJFKVA7LC1TxjZKWIi0aZ9W40ix2ASPqNGZmC5XM=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "6ddd43568b1b1629fa4a51a7e834324e8fae88eb",
-      "hash": "sha256-8AVr0ZDoXTqlDlF6L3sZq2XqU4Z7tNCksKqmeBhYA0Q=",
+      "rev": "37a77f767cd0a409a746e00bff005f6a9166d218",
+      "hash": "sha256-q23iUMsQow7mvtnvasLre9sVcGSWfmkYRGp0W15bEe0=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
