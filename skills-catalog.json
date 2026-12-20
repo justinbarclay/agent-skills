@@ -585,8 +585,8 @@
     "addyosmani": {
       "owner": "addyosmani",
       "repo": "agent-skills",
-      "rev": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-      "hash": "sha256-AjTH0d/+BcRkmM1Ltzxl8XqJ98ZxBSl5RF6TbUrpgPA=",
+      "rev": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "hash": "sha256-Gkz+AD6DP/zfLLoQlRKj0peoWZK1qmxDOypAinYpAKg=",
       "skills": {
         "accessibility-engineering": {
           "name": "accessibility-engineering",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "349eb107553f051004ac8fb48323ba4e0e804193",
-      "hash": "sha256-AdSZJFKVA7LC1TxjZKWIi0aZ9W40ix2ASPqNGZmC5XM=",
+      "rev": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "hash": "sha256-4hKYMz0//J5qbnQK8kNRJ5Vf/4oVByDMbnRZwazRuGM=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "37a77f767cd0a409a746e00bff005f6a9166d218",
-      "hash": "sha256-q23iUMsQow7mvtnvasLre9sVcGSWfmkYRGp0W15bEe0=",
+      "rev": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
+      "hash": "sha256-O73FB11nrMZ6r28NaeiHtgQQuaTsTK2KF097LHSzIpo=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "706c0fea3d676a5d2c51b12f5b4585e91c10c59d",
-      "hash": "sha256-xyyAvElxZ/SKa+KztSUX9PtOo0TiUvCxF3rLKIwWo1c=",
+      "rev": "a0edf196e1b51afc0b2abd0eb7df63c5c1d68dbd",
+      "hash": "sha256-taq2oFiYVGzx7F3JYsPpd8NwtW+syoaSxIDhOtqH1uA=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
