@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "8d96446740143586ef7f4d88e65873669764ab8b",
-      "hash": "sha256-QgP/FTYgUZFbNxW3BJUBS0S/n36o+vi6hOreeL0ZZG0=",
+      "rev": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+      "hash": "sha256-C0q5XOmZ6Cxn9O9dgFRDgmOd/pN4Z3U9pAQYzBUD5i8=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
-      "hash": "sha256-O73FB11nrMZ6r28NaeiHtgQQuaTsTK2KF097LHSzIpo=",
+      "rev": "0e62c9820c8b4a4b755e5fd3d7942635298fdd4d",
+      "hash": "sha256-6/iAET/h65MeQCi0otUq5+9T/qv3ZrjfiEldUxgz/1s=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "a0edf196e1b51afc0b2abd0eb7df63c5c1d68dbd",
-      "hash": "sha256-taq2oFiYVGzx7F3JYsPpd8NwtW+syoaSxIDhOtqH1uA=",
+      "rev": "6e20fdf588371d882f95a33d4d486175378c4dd7",
+      "hash": "sha256-s5BJQcIqZ43APosfh0kMIgN9BogyXbjn4GQNd9lee5E=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
