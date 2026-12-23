@@ -3,8 +3,8 @@
     "anthropics": {
       "owner": "anthropics",
       "repo": "skills",
-      "rev": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "hash": "sha256-nRGOpLtU+chTbXIm5j9nKTLWFhGz4I16NF3f0GAZibU=",
+      "rev": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "hash": "sha256-xpSuQcB2C81rJ4PZmTVooP7ZImtxVAbYtRzOsiNC2/I=",
       "skills": {
         "academy-guide": {
           "name": "academy-guide",
@@ -585,8 +585,8 @@
     "addyosmani": {
       "owner": "addyosmani",
       "repo": "agent-skills",
-      "rev": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "hash": "sha256-Gkz+AD6DP/zfLLoQlRKj0peoWZK1qmxDOypAinYpAKg=",
+      "rev": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "hash": "sha256-Pa4r1E6ndnqNnMIFISkAq+sIo47NQOxe22tF93vOexo=",
       "skills": {
         "accessibility-engineering": {
           "name": "accessibility-engineering",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "0e62c9820c8b4a4b755e5fd3d7942635298fdd4d",
-      "hash": "sha256-6/iAET/h65MeQCi0otUq5+9T/qv3ZrjfiEldUxgz/1s=",
+      "rev": "48669ee2546d78385e7ef9373fa389050f03b910",
+      "hash": "sha256-73udy7y/NoksawMpgKIuV0ccnSbID2OWdiRgZeH5+eA=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3553,7 +3553,7 @@
         },
         "x-money-guide": {
           "name": "x-money-guide",
-          "description": "Read this before the first X Money action in a session and again on any X Money error, refusal, or missing capability. Covers the approval rule for every action that moves money (always ask, every time, no exceptions), how the connection works (connection code plus passkey in the X app), how to guide the user through connect, reconnect, and revoke at x.com/i/money/settings/connections, and what each failure message means.",
+          "description": "Read this before the first X Money action in a session and again on any X Money error, refusal, or missing capability. Covers the approval rule for actions that move money (ask first with a SendToUser widget when a tool has a got_approval input; call send_money directly when it omits got_approval), how the connection works (connection code plus passkey in the X app), how to guide the user through connect, reconnect, and revoke at x.com/i/money/settings/connections, and what each failure message means.",
           "path": "third_party/x-money/skills/x-money-guide"
         }
       }
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "6e20fdf588371d882f95a33d4d486175378c4dd7",
-      "hash": "sha256-s5BJQcIqZ43APosfh0kMIgN9BogyXbjn4GQNd9lee5E=",
+      "rev": "5baaf1197f95f83bf3721a6046f986776a9db737",
+      "hash": "sha256-4gHorrpbOBSu+8lmm7rpVB8b1aerzeLe/z04sc4oJiI=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
