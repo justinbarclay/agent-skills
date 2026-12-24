@@ -2056,8 +2056,8 @@
     "hypergiant": {
       "owner": "gohypergiant",
       "repo": "agent-skills",
-      "rev": "b1ba4e6df2e32d486c7804709b1970dd7d40cb86",
-      "hash": "sha256-ya7YqseICuI/1HlXmhc/6uYIOyeAEAbR7bovfA+oRVQ=",
+      "rev": "4b7c246e3444ec3ab978985c4aae50e7f0c0277b",
+      "hash": "sha256-8x7ZqawAB8OjF7eUF35ismo60xsBhmxlrekA5nKbgSs=",
       "skills": {
         "accelint-ac-to-playwright": {
           "name": "accelint-ac-to-playwright",
@@ -2362,8 +2362,8 @@
     "stripe": {
       "owner": "stripe",
       "repo": "ai",
-      "rev": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
-      "hash": "sha256-C0q5XOmZ6Cxn9O9dgFRDgmOd/pN4Z3U9pAQYzBUD5i8=",
+      "rev": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
+      "hash": "sha256-A+7GlGTgpteLBObgrYWmD0zfGDKD38QaEFngK9rw8EY=",
       "skills": {
         "connect-recommend": {
           "name": "connect-recommend",
@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-      "hash": "sha256-4hKYMz0//J5qbnQK8kNRJ5Vf/4oVByDMbnRZwazRuGM=",
+      "rev": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "hash": "sha256-UxnLdzz4tYBNmHkEO561veiUpxpR4iMlgHQL5dLLuTw=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "48669ee2546d78385e7ef9373fa389050f03b910",
-      "hash": "sha256-73udy7y/NoksawMpgKIuV0ccnSbID2OWdiRgZeH5+eA=",
+      "rev": "b4dd22336193349fc85f21956cda8abb8e7ae0cb",
+      "hash": "sha256-MbdtWja97U6IV2Xr91OLgkw0PAx6dDo3vtPusQF4qgc=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "5baaf1197f95f83bf3721a6046f986776a9db737",
-      "hash": "sha256-4gHorrpbOBSu+8lmm7rpVB8b1aerzeLe/z04sc4oJiI=",
+      "rev": "db5229a1d5fd3184e35f8950b1e7f2c2f18f4267",
+      "hash": "sha256-e0nz1A9Ll9/3ypJY2oTQU4Xz8PpPsEhSOK/Yeuxp4AY=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
