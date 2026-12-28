@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "hash": "sha256-UxnLdzz4tYBNmHkEO561veiUpxpR4iMlgHQL5dLLuTw=",
+      "rev": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+      "hash": "sha256-eypp4zpMWzfbE2vC3VZoNG/eOM4QcpPye50PMTPE6L4=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "766d0a064144315dece84e2609dc6358cf2570cd",
-      "hash": "sha256-k2PsPwBTcXuylvkaGz6iu8CXIwrkUsw778CzyUkho6I=",
+      "rev": "374e2fd5325a4781b6759b8d9ea5dc2ae11a391c",
+      "hash": "sha256-+FI3W+mS8u4AFeX82HmoY7AjyeF7qsZ3R8L77Zq5zf8=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
