@@ -2425,8 +2425,8 @@
     "pocock": {
       "owner": "mattpocock",
       "repo": "skills",
-      "rev": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
-      "hash": "sha256-eypp4zpMWzfbE2vC3VZoNG/eOM4QcpPye50PMTPE6L4=",
+      "rev": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "hash": "sha256-pMzH5b/Cli220SwAfGRBClUT2EsShgoivC1O+0XPbrA=",
       "skills": {
         "ask-matt": {
           "name": "ask-matt",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
-      "hash": "sha256-+RaJW4cvR+7SvZq0uh+faBudr1VOwdbv0gTsxJz2e3o=",
+      "rev": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+      "hash": "sha256-mBBFyyFgjfgrTsSDyR/0vg3hgokQPC50jcFegtB9oss=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -3765,8 +3765,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "374e2fd5325a4781b6759b8d9ea5dc2ae11a391c",
-      "hash": "sha256-+FI3W+mS8u4AFeX82HmoY7AjyeF7qsZ3R8L77Zq5zf8=",
+      "rev": "e0da7f4d581858f5b12555180b6aa32aea85bc42",
+      "hash": "sha256-/SXeqa7jDEpb5RtMmxzph87DAcW3RCMCff+uqPzs4xk=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
@@ -3775,7 +3775,7 @@
         },
         "model-based-testing": {
           "name": "model-based-testing",
-          "description": "Write model-based tests with @xstate/test 2.0 beta, replace end-to-end tests with model-based tests without losing coverage, and visualize the model in Stately. Use for model-based testing, @xstate/test, generating tests from a state machine, testing every path, replacing Playwright, Cypress, Vitest, or Jest end-to-end tests with a model, coverage parity, or migrating from @xstate/test 0.x or 1.0 beta.",
+          "description": "Write model-based tests with @statelyai/test 2.0 beta, replace end-to-end tests with model-based tests without losing coverage, and visualize the model in Stately. Use for model-based testing, @statelyai/test (formerly @xstate/test), watching a model test run live, generating tests from a state machine, testing every path, replacing Playwright, Cypress, Vitest, or Jest end-to-end tests with a model, coverage parity, or migrating from @xstate/test.",
           "path": "skills/model-based-testing"
         },
         "readme": {
