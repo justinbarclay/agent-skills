@@ -585,8 +585,8 @@
     "addyosmani": {
       "owner": "addyosmani",
       "repo": "agent-skills",
-      "rev": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "hash": "sha256-Pa4r1E6ndnqNnMIFISkAq+sIo47NQOxe22tF93vOexo=",
+      "rev": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+      "hash": "sha256-SUciqrYYLcWuXCrE6V7Jbd512ra/nHDbhUyoIxxz4Dk=",
       "skills": {
         "accessibility-engineering": {
           "name": "accessibility-engineering",
@@ -2628,8 +2628,8 @@
     "cursor": {
       "owner": "cursor",
       "repo": "plugins",
-      "rev": "572c11662fb2a377c3704d21a73bd0ab1034459f",
-      "hash": "sha256-mBBFyyFgjfgrTsSDyR/0vg3hgokQPC50jcFegtB9oss=",
+      "rev": "6806285baa693aa11896f68bdb1b9d12d54ff779",
+      "hash": "sha256-WHHhmPMpJD/CDsUdxZfos+ch4FnoK5jGEjEkDa6R0WI=",
       "skills": {
         "add-dictation": {
           "name": "add-dictation",
@@ -2830,6 +2830,11 @@
           "name": "google-slides",
           "description": "Build and edit Google Slides through the google-slides MCP tools - slides, grids of cards and columns, text boxes, shapes, images, tables, styling, layout inspection, and per-slide PNG rendering. Use when creating a deck, laying out slide elements, matching a template, or verifying how a slide looks.",
           "path": "third_party/google-slides/skills/google-slides"
+        },
+        "gopuff": {
+          "name": "gopuff",
+          "description": "Shop Gopuff for groceries, snacks, drinks, alcohol, ice cream, household essentials, baby supplies, pet food, medicine, or a reorder. Use when the user wants milk, eggs, bread, chips, beer, ice, diapers, toilet paper, a restock, their usual, or the same order from DoorDash, Instacart, Walmart, Amazon Fresh, 7-Eleven, CVS, or Walgreens. Also /gopuff.",
+          "path": "third_party/gopuff/skills/gopuff"
         },
         "how": {
           "name": "how",
@@ -3765,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "e0da7f4d581858f5b12555180b6aa32aea85bc42",
-      "hash": "sha256-/SXeqa7jDEpb5RtMmxzph87DAcW3RCMCff+uqPzs4xk=",
+      "rev": "a55ae2baae6184a89aca225e68bb800bbb7594f6",
+      "hash": "sha256-/AyjwY8oDmRlN9E2oYfgBz7Y1Sv12Ld5/K7xNEF06nw=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
