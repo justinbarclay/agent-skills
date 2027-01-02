@@ -3770,8 +3770,8 @@
     "statelyai": {
       "owner": "statelyai",
       "repo": "skills",
-      "rev": "a55ae2baae6184a89aca225e68bb800bbb7594f6",
-      "hash": "sha256-/AyjwY8oDmRlN9E2oYfgBz7Y1Sv12Ld5/K7xNEF06nw=",
+      "rev": "046722129814518bb6640ab9f6bf4346dda6ba48",
+      "hash": "sha256-pmjMp6KH/Z+vm094XcAQo402YQrGcfVvf+CVMbFOifU=",
       "skills": {
         "inspect-app": {
           "name": "inspect-app",
